@@ -1,0 +1,1059 @@
+2026-02-18 22:17:55,184 - INFO - ==== INICIO DEL PROCESO ====
+2026-02-18 22:17:55,184 - INFO - Extrayendo datos...
+2026-02-18 22:17:55,189 - INFO - Transformando datos...
+2026-02-18 22:17:55,234 - INFO - Cargando datos en base de datos...
+2026-02-18 22:17:55,294 - INFO - ETL finalizado correctamente
+2026-02-18 22:17:55,294 - INFO - Iniciando modelado Monomia
+2026-02-18 22:17:55,305 - INFO - Costo Unitario - Cargo transporte SDL: Dn, m -> Modelo: LinearRegression
+2026-02-18 22:17:55,312 - INFO - Costo Unitario - Cargo transporte SDL: Dn,m -> Modelo: LinearRegression
+2026-02-18 22:17:55,319 - INFO - Costo Unitario - Cargo transporte STN: Tm -> Modelo: Ridge
+2026-02-18 22:17:55,326 - INFO - Costo Unitario - Costo Compra: Gm, i -> Modelo: LinearRegression
+2026-02-18 22:17:55,332 - INFO - Costo Unitario - Costo G, T, pérdidas: PRn, m -> Modelo: Ridge
+2026-02-18 22:17:55,340 - INFO - Costo Unitario - Costo G,T, pérdidas: PRn,m -> Modelo: LinearRegression
+2026-02-18 22:17:55,346 - INFO - Costo Unitario - Costo compra: Gm, i -> Modelo: Ridge
+2026-02-18 22:17:55,353 - INFO - Costo Unitario - Margen comercialización: CVm, i, j -> Modelo: Ridge
+2026-02-18 22:17:55,360 - INFO - Costo Unitario - Margen comercialización: CVm,i,j -> Modelo: Ridge
+2026-02-18 22:17:55,367 - INFO - Costo Unitario - Restricciones: Rm -> Modelo: Ridge
+2026-02-18 22:17:55,374 - INFO - No Residencial - ESPD -> Modelo: LinearRegression
+2026-02-18 22:17:55,381 - INFO - No Residencial - Industrial y Comercial -> Modelo: LinearRegression
+2026-02-18 22:17:55,388 - INFO - No Residencial - Oficial y Exentos de Contribución -> Modelo: LinearRegression
+2026-02-18 22:17:55,395 - INFO - Residencial - Estrato 1 -> Modelo: LinearRegression
+2026-02-18 22:17:55,402 - INFO - Residencial - Estrato 2 -> Modelo: LinearRegression
+2026-02-18 22:17:55,409 - INFO - Residencial - Estrato 3 -> Modelo: LinearRegression
+2026-02-18 22:17:55,415 - INFO - Residencial - Estrato 4 -> Modelo: LinearRegression
+2026-02-18 22:17:55,422 - INFO - Residencial - Estrato 5 -> Modelo: LinearRegression
+2026-02-18 22:17:55,429 - INFO - Residencial - Estrato 5 y 6 -> Modelo: LinearRegression
+2026-02-18 22:17:55,436 - INFO - Residencial - Estrato 6 -> Modelo: LinearRegression
+2026-02-18 22:17:55,442 - INFO - Áreas Comunes - Con Contribución -> Modelo: LinearRegression
+2026-02-18 22:17:55,450 - INFO - Áreas Comunes - Con contribución -> Modelo: LinearRegression
+2026-02-18 22:17:55,456 - INFO - Áreas Comunes - Sin Contribución -> Modelo: LinearRegression
+2026-02-18 22:17:55,463 - INFO - Áreas Comunes - Sin contribución -> Modelo: LinearRegression
+2026-02-18 22:17:55,490 - INFO - Predicciones guardadas correctamente
+2026-02-18 22:17:55,490 - INFO - ==== PROCESO FINALIZADO EXITITOSAMENTE ====
+2026-02-18 22:25:09,814 - INFO - ==== INICIO DEL PROCESO ====
+2026-02-18 22:25:09,814 - INFO - Extrayendo datos...
+2026-02-18 22:25:09,820 - INFO - Transformando datos...
+2026-02-18 22:25:09,865 - INFO - Cargando datos en base de datos...
+2026-02-18 22:25:09,926 - INFO - Iniciando modelado hasta 2025
+2026-02-18 22:25:09,938 - INFO - Proyección generada hasta 2025 para No Residencial
+2026-02-18 22:25:09,945 - INFO - Proyección generada hasta 2025 para Residencial
+2026-02-18 22:25:09,969 - INFO - ==== PROCESO FINALIZADO EXITOSAMENTE ====
+2026-02-18 22:25:14,824 - INFO - ==== INICIO DEL PROCESO ====
+2026-02-18 22:25:14,824 - INFO - Extrayendo datos...
+2026-02-18 22:25:14,833 - INFO - Transformando datos...
+2026-02-18 22:25:14,880 - INFO - Cargando datos en base de datos...
+2026-02-18 22:25:14,942 - INFO - Iniciando modelado hasta 2025
+2026-02-18 22:25:14,954 - INFO - Proyección generada hasta 2025 para No Residencial
+2026-02-18 22:25:14,961 - INFO - Proyección generada hasta 2025 para Residencial
+2026-02-18 22:25:14,991 - INFO - ==== PROCESO FINALIZADO EXITOSAMENTE ====
+2026-02-18 22:29:54,775 - INFO - ==== INICIO DEL PROCESO ====
+2026-02-18 22:29:54,775 - INFO - Extrayendo datos...
+2026-02-18 22:29:54,781 - INFO - Transformando datos...
+2026-02-18 22:29:54,811 - INFO - Cargando datos en base de datos...
+2026-02-18 22:29:54,872 - INFO - Iniciando modelado hasta 2025
+2026-02-18 22:29:54,886 - INFO - Proyección generada hasta 2025 para No Residencial
+2026-02-18 22:29:54,896 - INFO - Proyección generada hasta 2025 para Residencial
+2026-02-18 22:29:54,928 - INFO - ==== PROCESO FINALIZADO EXITOSAMENTE ====
+2026-02-18 22:29:58,747 - INFO - ==== INICIO DEL PROCESO ====
+2026-02-18 22:29:58,747 - INFO - Extrayendo datos...
+2026-02-18 22:29:58,753 - INFO - Transformando datos...
+2026-02-18 22:29:58,781 - INFO - Cargando datos en base de datos...
+2026-02-18 22:29:58,851 - INFO - Iniciando modelado hasta 2025
+2026-02-18 22:29:58,865 - INFO - Proyección generada hasta 2025 para No Residencial
+2026-02-18 22:29:58,874 - INFO - Proyección generada hasta 2025 para Residencial
+2026-02-18 22:29:58,913 - INFO - ==== PROCESO FINALIZADO EXITOSAMENTE ====
+2026-02-18 22:31:30,082 - INFO - ==== INICIO DEL PROCESO ====
+2026-02-18 22:31:30,083 - INFO - Extrayendo datos...
+2026-02-18 22:31:30,088 - INFO - Transformando datos...
+2026-02-18 22:31:30,117 - INFO - Cargando datos en base de datos...
+2026-02-18 22:31:30,176 - INFO - Iniciando modelado hasta 2025
+2026-02-18 22:31:30,190 - INFO - Proyección generada hasta 2025 para No Residencial - ESPD
+2026-02-18 22:31:30,200 - INFO - Proyección generada hasta 2025 para No Residencial - Industrial y Comercial
+2026-02-18 22:31:30,209 - INFO - Proyección generada hasta 2025 para No Residencial - Oficial y Exentos de Contribución
+2026-02-18 22:31:30,219 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 1
+2026-02-18 22:31:30,228 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 2
+2026-02-18 22:31:30,238 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 3
+2026-02-18 22:31:30,247 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 4
+2026-02-18 22:31:30,261 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 5
+2026-02-18 22:31:30,270 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 5 y 6
+2026-02-18 22:31:30,284 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 6
+2026-02-18 22:31:30,318 - INFO - ==== PROCESO FINALIZADO EXITOSAMENTE ====
+2026-02-18 22:35:52,844 - INFO - ==== INICIO DEL PROCESO ====
+2026-02-18 22:35:52,844 - INFO - Extrayendo datos...
+2026-02-18 22:35:52,850 - INFO - Transformando datos...
+2026-02-18 22:35:52,879 - INFO - Cargando datos en base de datos...
+2026-02-18 22:35:52,951 - INFO - Iniciando modelado mejorado hasta 2025
+2026-02-18 22:35:52,967 - INFO - Proyección generada hasta 2025 para No Residencial - ESPD
+2026-02-18 22:35:52,977 - INFO - Proyección generada hasta 2025 para No Residencial - Industrial y Comercial
+2026-02-18 22:35:52,987 - INFO - Proyección generada hasta 2025 para No Residencial - Oficial y Exentos de Contribución
+2026-02-18 22:35:52,997 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 1
+2026-02-18 22:35:53,008 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 2
+2026-02-18 22:35:53,018 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 3
+2026-02-18 22:35:53,028 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 4
+2026-02-18 22:35:53,043 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 5
+2026-02-18 22:35:53,053 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 5 y 6
+2026-02-18 22:35:53,068 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 6
+2026-02-18 22:35:53,099 - INFO - ==== PROCESO FINALIZADO EXITOSAMENTE ====
+2026-02-18 22:36:23,955 - INFO - ==== INICIO DEL PROCESO ====
+2026-02-18 22:36:23,955 - INFO - Extrayendo datos...
+2026-02-18 22:36:23,961 - INFO - Transformando datos...
+2026-02-18 22:36:23,990 - INFO - Cargando datos en base de datos...
+2026-02-18 22:36:24,051 - INFO - Iniciando modelado hasta 2025
+2026-02-18 22:36:24,065 - INFO - Proyección generada hasta 2025 para No Residencial - ESPD
+2026-02-18 22:36:24,075 - INFO - Proyección generada hasta 2025 para No Residencial - Industrial y Comercial
+2026-02-18 22:36:24,084 - INFO - Proyección generada hasta 2025 para No Residencial - Oficial y Exentos de Contribución
+2026-02-18 22:36:24,093 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 1
+2026-02-18 22:36:24,103 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 2
+2026-02-18 22:36:24,112 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 3
+2026-02-18 22:36:24,122 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 4
+2026-02-18 22:36:24,136 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 5
+2026-02-18 22:36:24,145 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 5 y 6
+2026-02-18 22:36:24,160 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 6
+2026-02-18 22:36:24,192 - INFO - ==== PROCESO FINALIZADO EXITOSAMENTE ====
+2026-02-18 22:36:29,161 - INFO - ==== INICIO DEL PROCESO ====
+2026-02-18 22:36:29,161 - INFO - Extrayendo datos...
+2026-02-18 22:36:29,167 - INFO - Transformando datos...
+2026-02-18 22:36:29,195 - INFO - Cargando datos en base de datos...
+2026-02-18 22:36:29,261 - INFO - Iniciando modelado mejorado hasta 2025
+2026-02-18 22:36:29,279 - INFO - Proyección generada hasta 2025 para No Residencial - ESPD
+2026-02-18 22:36:29,291 - INFO - Proyección generada hasta 2025 para No Residencial - Industrial y Comercial
+2026-02-18 22:36:29,301 - INFO - Proyección generada hasta 2025 para No Residencial - Oficial y Exentos de Contribución
+2026-02-18 22:36:29,311 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 1
+2026-02-18 22:36:29,321 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 2
+2026-02-18 22:36:29,331 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 3
+2026-02-18 22:36:29,341 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 4
+2026-02-18 22:36:29,356 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 5
+2026-02-18 22:36:29,367 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 5 y 6
+2026-02-18 22:36:29,382 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 6
+2026-02-18 22:36:29,424 - INFO - ==== PROCESO FINALIZADO EXITOSAMENTE ====
+2026-02-18 22:36:44,581 - INFO - ==== INICIO DEL PROCESO ====
+2026-02-18 22:36:44,582 - INFO - Extrayendo datos...
+2026-02-18 22:36:44,588 - INFO - Transformando datos...
+2026-02-18 22:36:44,618 - INFO - Cargando datos en base de datos...
+2026-02-18 22:36:44,672 - INFO - Iniciando modelado hasta 2025
+2026-02-18 22:36:44,687 - INFO - Proyección generada hasta 2025 para No Residencial - ESPD
+2026-02-18 22:36:44,697 - INFO - Proyección generada hasta 2025 para No Residencial - Industrial y Comercial
+2026-02-18 22:36:44,706 - INFO - Proyección generada hasta 2025 para No Residencial - Oficial y Exentos de Contribución
+2026-02-18 22:36:44,716 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 1
+2026-02-18 22:36:44,726 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 2
+2026-02-18 22:36:44,735 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 3
+2026-02-18 22:36:44,744 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 4
+2026-02-18 22:36:44,758 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 5
+2026-02-18 22:36:44,768 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 5 y 6
+2026-02-18 22:36:44,782 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 6
+2026-02-18 22:36:44,808 - INFO - ==== PROCESO FINALIZADO EXITOSAMENTE ====
+2026-02-18 22:38:22,131 - INFO - ==== INICIO DEL PROCESO ====
+2026-02-18 22:38:22,132 - INFO - Extrayendo datos...
+2026-02-18 22:38:22,138 - INFO - Transformando datos...
+2026-02-18 22:38:22,166 - INFO - Cargando datos en base de datos...
+2026-02-18 22:38:22,236 - INFO - Iniciando modelado hasta 2025
+2026-02-18 22:38:22,251 - INFO - Proyección generada hasta 2025 para No Residencial - ESPD
+2026-02-18 22:38:22,260 - INFO - Proyección generada hasta 2025 para No Residencial - Industrial y Comercial
+2026-02-18 22:38:22,269 - INFO - Proyección generada hasta 2025 para No Residencial - Oficial y Exentos de Contribución
+2026-02-18 22:38:22,279 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 1
+2026-02-18 22:38:22,288 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 2
+2026-02-18 22:38:22,297 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 3
+2026-02-18 22:38:22,306 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 4
+2026-02-18 22:38:22,320 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 5
+2026-02-18 22:38:22,329 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 5 y 6
+2026-02-18 22:38:22,344 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 6
+2026-02-18 22:38:22,381 - INFO - ==== PROCESO FINALIZADO EXITOSAMENTE ====
+2026-02-18 22:38:35,449 - INFO - ==== INICIO DEL PROCESO ====
+2026-02-18 22:38:35,449 - INFO - Extrayendo datos...
+2026-02-18 22:38:35,455 - INFO - Transformando datos...
+2026-02-18 22:38:35,484 - INFO - Cargando datos en base de datos...
+2026-02-18 22:38:35,554 - INFO - Iniciando modelado hasta 2025
+2026-02-18 22:38:35,569 - INFO - Proyección generada hasta 2025 para No Residencial - ESPD
+2026-02-18 22:38:35,579 - INFO - Proyección generada hasta 2025 para No Residencial - Industrial y Comercial
+2026-02-18 22:38:35,588 - INFO - Proyección generada hasta 2025 para No Residencial - Oficial y Exentos de Contribución
+2026-02-18 22:38:35,597 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 1
+2026-02-18 22:38:35,607 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 2
+2026-02-18 22:38:35,617 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 3
+2026-02-18 22:38:35,626 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 4
+2026-02-18 22:38:35,641 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 5
+2026-02-18 22:38:35,651 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 5 y 6
+2026-02-18 22:38:35,665 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 6
+2026-02-18 22:38:35,698 - INFO - ==== PROCESO FINALIZADO EXITOSAMENTE ====
+2026-02-18 22:38:43,446 - INFO - ==== INICIO DEL PROCESO ====
+2026-02-18 22:38:43,446 - INFO - Extrayendo datos...
+2026-02-18 22:38:43,452 - INFO - Transformando datos...
+2026-02-18 22:38:43,481 - INFO - Cargando datos en base de datos...
+2026-02-18 22:38:43,548 - INFO - Iniciando modelado hasta 2025
+2026-02-18 22:38:43,563 - INFO - Proyección generada hasta 2025 para No Residencial - ESPD
+2026-02-18 22:38:43,572 - INFO - Proyección generada hasta 2025 para No Residencial - Industrial y Comercial
+2026-02-18 22:38:43,582 - INFO - Proyección generada hasta 2025 para No Residencial - Oficial y Exentos de Contribución
+2026-02-18 22:38:43,591 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 1
+2026-02-18 22:38:43,600 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 2
+2026-02-18 22:38:43,609 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 3
+2026-02-18 22:38:43,619 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 4
+2026-02-18 22:38:43,633 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 5
+2026-02-18 22:38:43,643 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 5 y 6
+2026-02-18 22:38:43,658 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 6
+2026-02-18 22:38:43,693 - INFO - ==== PROCESO FINALIZADO EXITOSAMENTE ====
+2026-02-18 22:52:04,342 - INFO - ==== INICIO DEL PROCESO ====
+2026-02-18 22:52:04,342 - INFO - Extrayendo datos...
+2026-02-18 22:52:04,349 - INFO - Transformando datos...
+2026-02-18 22:52:04,378 - INFO - Cargando datos en base de datos...
+2026-02-18 22:52:04,433 - INFO - Iniciando modelado hasta 2025
+2026-02-18 22:52:04,454 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 1 - 0-CS
+2026-02-18 22:52:04,469 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 1 - Mayor CS
+2026-02-18 22:52:04,478 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 1 - Rango 0 - CS
+2026-02-18 22:52:04,488 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 1 - Rango > CS
+2026-02-18 22:52:04,502 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 2 - 0-CS
+2026-02-18 22:52:04,517 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 2 - Mayor CS
+2026-02-18 22:52:04,526 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 2 - Rango 0 - CS
+2026-02-18 22:52:04,536 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 2 - Rango > CS
+2026-02-18 22:52:04,552 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 3 - 0-CS
+2026-02-18 22:52:04,567 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 3 - Mayor CS
+2026-02-18 22:52:04,578 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 3 - Rango 0 - CS
+2026-02-18 22:52:04,588 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 3 - Rango > CS
+2026-02-18 22:52:04,597 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 4 - Todo el consumo
+2026-02-18 22:52:04,612 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-18 22:52:04,621 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 5 y 6 - Todo el consumo
+2026-02-18 22:52:04,636 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-18 22:52:04,678 - INFO - ==== PROCESO FINALIZADO EXITOSAMENTE ====
+2026-02-18 22:58:16,460 - INFO - ==== INICIO DEL PROCESO ====
+2026-02-18 22:58:16,460 - INFO - Extrayendo datos...
+2026-02-18 22:58:16,466 - INFO - Transformando datos...
+2026-02-18 22:58:16,497 - INFO - Cargando datos en base de datos...
+2026-02-18 22:58:16,556 - INFO - Iniciando modelado hasta 2025
+2026-02-18 22:58:16,571 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 1 - Rango 0 - CS
+2026-02-18 22:58:16,581 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 1 - Rango > CS
+2026-02-18 22:58:16,590 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 2 - Rango 0 - CS
+2026-02-18 22:58:16,599 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 2 - Rango > CS
+2026-02-18 22:58:16,608 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 3 - Rango 0 - CS
+2026-02-18 22:58:16,618 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 3 - Rango > CS
+2026-02-18 22:58:16,627 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 4 - Todo el consumo
+2026-02-18 22:58:16,641 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-18 22:58:16,651 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 5 y 6 - Todo el consumo
+2026-02-18 22:58:16,666 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-18 22:58:16,706 - INFO - ==== PROCESO FINALIZADO EXITOSAMENTE ====
+2026-02-19 20:25:48,769 - INFO - ==== INICIO DEL PROCESO ====
+2026-02-19 20:25:48,769 - INFO - Extrayendo datos...
+2026-02-19 20:25:48,784 - INFO - Transformando datos...
+2026-02-19 20:25:48,832 - INFO - Cargando datos en base de datos...
+2026-02-19 20:25:48,890 - INFO - Iniciando modelado hasta 2025
+2026-02-19 20:25:48,925 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 1 - Rango 0 - CS
+2026-02-19 20:25:48,935 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 1 - Rango > CS
+2026-02-19 20:25:48,945 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 2 - Rango 0 - CS
+2026-02-19 20:25:48,955 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 2 - Rango > CS
+2026-02-19 20:25:48,964 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 3 - Rango 0 - CS
+2026-02-19 20:25:48,974 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 3 - Rango > CS
+2026-02-19 20:25:48,983 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 4 - Todo el consumo
+2026-02-19 20:25:48,998 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:25:49,007 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 5 y 6 - Todo el consumo
+2026-02-19 20:25:49,022 - INFO - Proyección generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:25:49,051 - INFO - ==== PROCESO FINALIZADO EXITOSAMENTE ====
+2026-02-19 20:25:59,766 - INFO - ==== INICIO DEL PROCESO ====
+2026-02-19 20:25:59,766 - INFO - Extrayendo datos...
+2026-02-19 20:25:59,772 - INFO - Transformando datos...
+2026-02-19 20:25:59,814 - INFO - Cargando datos en base de datos...
+2026-02-19 20:25:59,873 - INFO - Iniciando modelado hasta 2025
+2026-02-19 20:25:59,888 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango 0 - CS
+2026-02-19 20:25:59,898 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango > CS
+2026-02-19 20:25:59,908 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango 0 - CS
+2026-02-19 20:25:59,918 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango > CS
+2026-02-19 20:25:59,927 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango 0 - CS
+2026-02-19 20:25:59,937 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango > CS
+2026-02-19 20:25:59,946 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 4 - Todo el consumo
+2026-02-19 20:25:59,962 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:25:59,971 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 y 6 - Todo el consumo
+2026-02-19 20:25:59,987 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:26:00,021 - INFO - ==== PROCESO FINALIZADO EXITOSAMENTE ====
+2026-02-19 20:33:04,406 - INFO - ==== INICIO DEL PROCESO ====
+2026-02-19 20:33:04,406 - INFO - Extrayendo datos...
+2026-02-19 20:33:04,414 - INFO - Transformando datos...
+2026-02-19 20:33:04,443 - INFO - Cargando datos en base de datos...
+2026-02-19 20:33:04,503 - INFO - Iniciando modelado hasta 2025
+2026-02-19 20:33:04,518 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango 0 - CS
+2026-02-19 20:33:04,528 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango > CS
+2026-02-19 20:33:04,536 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango 0 - CS
+2026-02-19 20:33:04,546 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango > CS
+2026-02-19 20:33:04,555 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango 0 - CS
+2026-02-19 20:33:04,564 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango > CS
+2026-02-19 20:33:04,573 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 4 - Todo el consumo
+2026-02-19 20:33:04,587 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:33:04,596 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 y 6 - Todo el consumo
+2026-02-19 20:33:04,610 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:33:04,643 - INFO - ==== PROCESO FINALIZADO EXITOSAMENTE ====
+2026-02-19 20:38:10,235 - INFO - ==== INICIO DEL PROCESO ====
+2026-02-19 20:38:10,249 - WARNING - Intento 1 fallido en transform: 'Rango de Conso'
+2026-02-19 20:38:12,252 - WARNING - Intento 2 fallido en transform: 'Rango de Conso'
+2026-02-19 20:38:14,254 - WARNING - Intento 3 fallido en transform: 'Rango de Conso'
+2026-02-19 20:38:16,254 - ERROR - Error general: transform falló después de 3 intentos
+2026-02-19 20:40:10,100 - INFO - ==== INICIO DEL PROCESO ====
+2026-02-19 20:40:10,456 - INFO - ==== PROCESO FINALIZADO ====
+2026-02-19 20:45:25,440 - INFO - ==== INICIO DEL PROCESO ====
+2026-02-19 20:45:25,440 - INFO - Extrayendo datos...
+2026-02-19 20:45:25,449 - INFO - Transformando datos...
+2026-02-19 20:45:25,484 - INFO - Cargando datos en base de datos...
+2026-02-19 20:45:25,544 - INFO - Iniciando modelado hasta 2025
+2026-02-19 20:45:25,553 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango 0 - CS
+2026-02-19 20:45:25,554 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango 0 - CS
+2026-02-19 20:45:25,554 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango 0 - CS
+2026-02-19 20:45:25,554 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango 0 - CS
+2026-02-19 20:45:25,555 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango 0 - CS
+2026-02-19 20:45:25,555 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango 0 - CS
+2026-02-19 20:45:25,555 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango 0 - CS
+2026-02-19 20:45:25,556 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango 0 - CS
+2026-02-19 20:45:25,556 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango 0 - CS
+2026-02-19 20:45:25,556 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango 0 - CS
+2026-02-19 20:45:25,556 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango 0 - CS
+2026-02-19 20:45:25,557 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango 0 - CS
+2026-02-19 20:45:25,557 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango 0 - CS
+2026-02-19 20:45:25,557 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango 0 - CS
+2026-02-19 20:45:25,557 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango 0 - CS
+2026-02-19 20:45:25,558 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango 0 - CS
+2026-02-19 20:45:25,558 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango 0 - CS
+2026-02-19 20:45:25,558 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango 0 - CS
+2026-02-19 20:45:25,559 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango 0 - CS
+2026-02-19 20:45:25,559 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango 0 - CS
+2026-02-19 20:45:25,559 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango 0 - CS
+2026-02-19 20:45:25,560 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango 0 - CS
+2026-02-19 20:45:25,560 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango 0 - CS
+2026-02-19 20:45:25,560 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango 0 - CS
+2026-02-19 20:45:25,560 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango 0 - CS
+2026-02-19 20:45:25,561 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango 0 - CS
+2026-02-19 20:45:25,561 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango 0 - CS
+2026-02-19 20:45:25,561 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango 0 - CS
+2026-02-19 20:45:25,562 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango 0 - CS
+2026-02-19 20:45:25,562 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango 0 - CS
+2026-02-19 20:45:25,562 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango 0 - CS
+2026-02-19 20:45:25,563 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango 0 - CS
+2026-02-19 20:45:25,563 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango 0 - CS
+2026-02-19 20:45:25,563 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango 0 - CS
+2026-02-19 20:45:25,563 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango 0 - CS
+2026-02-19 20:45:25,564 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango 0 - CS
+2026-02-19 20:45:25,564 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango 0 - CS
+2026-02-19 20:45:25,564 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango 0 - CS
+2026-02-19 20:45:25,565 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango 0 - CS
+2026-02-19 20:45:25,565 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango 0 - CS
+2026-02-19 20:45:25,565 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango 0 - CS
+2026-02-19 20:45:25,565 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango 0 - CS
+2026-02-19 20:45:25,566 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango 0 - CS
+2026-02-19 20:45:25,566 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango 0 - CS
+2026-02-19 20:45:25,566 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango 0 - CS
+2026-02-19 20:45:25,567 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango 0 - CS
+2026-02-19 20:45:25,567 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango 0 - CS
+2026-02-19 20:45:25,567 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango 0 - CS
+2026-02-19 20:45:25,572 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango > CS
+2026-02-19 20:45:25,573 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango > CS
+2026-02-19 20:45:25,573 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango > CS
+2026-02-19 20:45:25,573 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango > CS
+2026-02-19 20:45:25,573 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango > CS
+2026-02-19 20:45:25,574 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango > CS
+2026-02-19 20:45:25,574 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango > CS
+2026-02-19 20:45:25,574 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango > CS
+2026-02-19 20:45:25,575 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango > CS
+2026-02-19 20:45:25,575 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango > CS
+2026-02-19 20:45:25,575 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango > CS
+2026-02-19 20:45:25,576 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango > CS
+2026-02-19 20:45:25,576 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango > CS
+2026-02-19 20:45:25,576 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango > CS
+2026-02-19 20:45:25,577 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango > CS
+2026-02-19 20:45:25,577 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango > CS
+2026-02-19 20:45:25,577 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango > CS
+2026-02-19 20:45:25,577 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango > CS
+2026-02-19 20:45:25,578 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango > CS
+2026-02-19 20:45:25,578 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango > CS
+2026-02-19 20:45:25,578 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango > CS
+2026-02-19 20:45:25,578 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango > CS
+2026-02-19 20:45:25,579 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango > CS
+2026-02-19 20:45:25,579 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango > CS
+2026-02-19 20:45:25,579 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango > CS
+2026-02-19 20:45:25,580 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango > CS
+2026-02-19 20:45:25,580 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango > CS
+2026-02-19 20:45:25,581 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango > CS
+2026-02-19 20:45:25,581 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango > CS
+2026-02-19 20:45:25,581 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango > CS
+2026-02-19 20:45:25,582 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango > CS
+2026-02-19 20:45:25,582 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango > CS
+2026-02-19 20:45:25,582 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango > CS
+2026-02-19 20:45:25,583 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango > CS
+2026-02-19 20:45:25,583 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango > CS
+2026-02-19 20:45:25,583 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango > CS
+2026-02-19 20:45:25,584 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango > CS
+2026-02-19 20:45:25,584 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango > CS
+2026-02-19 20:45:25,584 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango > CS
+2026-02-19 20:45:25,585 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango > CS
+2026-02-19 20:45:25,585 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango > CS
+2026-02-19 20:45:25,585 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango > CS
+2026-02-19 20:45:25,585 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango > CS
+2026-02-19 20:45:25,586 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango > CS
+2026-02-19 20:45:25,586 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango > CS
+2026-02-19 20:45:25,586 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango > CS
+2026-02-19 20:45:25,586 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango > CS
+2026-02-19 20:45:25,587 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango > CS
+2026-02-19 20:45:25,592 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango 0 - CS
+2026-02-19 20:45:25,593 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango 0 - CS
+2026-02-19 20:45:25,593 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango 0 - CS
+2026-02-19 20:45:25,593 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango 0 - CS
+2026-02-19 20:45:25,594 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango 0 - CS
+2026-02-19 20:45:25,594 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango 0 - CS
+2026-02-19 20:45:25,594 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango 0 - CS
+2026-02-19 20:45:25,594 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango 0 - CS
+2026-02-19 20:45:25,595 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango 0 - CS
+2026-02-19 20:45:25,595 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango 0 - CS
+2026-02-19 20:45:25,595 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango 0 - CS
+2026-02-19 20:45:25,596 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango 0 - CS
+2026-02-19 20:45:25,596 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango 0 - CS
+2026-02-19 20:45:25,596 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango 0 - CS
+2026-02-19 20:45:25,597 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango 0 - CS
+2026-02-19 20:45:25,597 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango 0 - CS
+2026-02-19 20:45:25,597 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango 0 - CS
+2026-02-19 20:45:25,598 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango 0 - CS
+2026-02-19 20:45:25,598 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango 0 - CS
+2026-02-19 20:45:25,598 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango 0 - CS
+2026-02-19 20:45:25,599 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango 0 - CS
+2026-02-19 20:45:25,599 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango 0 - CS
+2026-02-19 20:45:25,599 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango 0 - CS
+2026-02-19 20:45:25,599 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango 0 - CS
+2026-02-19 20:45:25,600 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango 0 - CS
+2026-02-19 20:45:25,600 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango 0 - CS
+2026-02-19 20:45:25,600 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango 0 - CS
+2026-02-19 20:45:25,601 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango 0 - CS
+2026-02-19 20:45:25,601 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango 0 - CS
+2026-02-19 20:45:25,601 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango 0 - CS
+2026-02-19 20:45:25,602 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango 0 - CS
+2026-02-19 20:45:25,602 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango 0 - CS
+2026-02-19 20:45:25,602 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango 0 - CS
+2026-02-19 20:45:25,602 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango 0 - CS
+2026-02-19 20:45:25,603 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango 0 - CS
+2026-02-19 20:45:25,603 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango 0 - CS
+2026-02-19 20:45:25,603 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango 0 - CS
+2026-02-19 20:45:25,604 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango 0 - CS
+2026-02-19 20:45:25,604 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango 0 - CS
+2026-02-19 20:45:25,604 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango 0 - CS
+2026-02-19 20:45:25,604 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango 0 - CS
+2026-02-19 20:45:25,605 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango 0 - CS
+2026-02-19 20:45:25,605 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango 0 - CS
+2026-02-19 20:45:25,605 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango 0 - CS
+2026-02-19 20:45:25,606 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango 0 - CS
+2026-02-19 20:45:25,606 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango 0 - CS
+2026-02-19 20:45:25,606 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango 0 - CS
+2026-02-19 20:45:25,607 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango 0 - CS
+2026-02-19 20:45:25,613 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango > CS
+2026-02-19 20:45:25,613 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango > CS
+2026-02-19 20:45:25,613 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango > CS
+2026-02-19 20:45:25,614 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango > CS
+2026-02-19 20:45:25,614 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango > CS
+2026-02-19 20:45:25,614 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango > CS
+2026-02-19 20:45:25,615 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango > CS
+2026-02-19 20:45:25,615 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango > CS
+2026-02-19 20:45:25,615 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango > CS
+2026-02-19 20:45:25,615 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango > CS
+2026-02-19 20:45:25,616 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango > CS
+2026-02-19 20:45:25,616 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango > CS
+2026-02-19 20:45:25,616 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango > CS
+2026-02-19 20:45:25,617 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango > CS
+2026-02-19 20:45:25,617 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango > CS
+2026-02-19 20:45:25,617 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango > CS
+2026-02-19 20:45:25,618 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango > CS
+2026-02-19 20:45:25,618 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango > CS
+2026-02-19 20:45:25,618 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango > CS
+2026-02-19 20:45:25,619 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango > CS
+2026-02-19 20:45:25,619 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango > CS
+2026-02-19 20:45:25,619 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango > CS
+2026-02-19 20:45:25,620 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango > CS
+2026-02-19 20:45:25,620 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango > CS
+2026-02-19 20:45:25,620 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango > CS
+2026-02-19 20:45:25,620 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango > CS
+2026-02-19 20:45:25,621 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango > CS
+2026-02-19 20:45:25,621 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango > CS
+2026-02-19 20:45:25,621 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango > CS
+2026-02-19 20:45:25,622 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango > CS
+2026-02-19 20:45:25,622 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango > CS
+2026-02-19 20:45:25,622 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango > CS
+2026-02-19 20:45:25,622 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango > CS
+2026-02-19 20:45:25,623 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango > CS
+2026-02-19 20:45:25,623 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango > CS
+2026-02-19 20:45:25,623 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango > CS
+2026-02-19 20:45:25,624 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango > CS
+2026-02-19 20:45:25,624 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango > CS
+2026-02-19 20:45:25,624 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango > CS
+2026-02-19 20:45:25,624 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango > CS
+2026-02-19 20:45:25,625 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango > CS
+2026-02-19 20:45:25,625 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango > CS
+2026-02-19 20:45:25,625 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango > CS
+2026-02-19 20:45:25,626 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango > CS
+2026-02-19 20:45:25,626 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango > CS
+2026-02-19 20:45:25,626 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango > CS
+2026-02-19 20:45:25,627 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango > CS
+2026-02-19 20:45:25,627 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango > CS
+2026-02-19 20:45:25,632 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango 0 - CS
+2026-02-19 20:45:25,633 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango 0 - CS
+2026-02-19 20:45:25,633 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango 0 - CS
+2026-02-19 20:45:25,633 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango 0 - CS
+2026-02-19 20:45:25,634 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango 0 - CS
+2026-02-19 20:45:25,634 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango 0 - CS
+2026-02-19 20:45:25,634 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango 0 - CS
+2026-02-19 20:45:25,635 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango 0 - CS
+2026-02-19 20:45:25,635 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango 0 - CS
+2026-02-19 20:45:25,635 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango 0 - CS
+2026-02-19 20:45:25,636 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango 0 - CS
+2026-02-19 20:45:25,636 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango 0 - CS
+2026-02-19 20:45:25,636 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango 0 - CS
+2026-02-19 20:45:25,636 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango 0 - CS
+2026-02-19 20:45:25,637 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango 0 - CS
+2026-02-19 20:45:25,637 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango 0 - CS
+2026-02-19 20:45:25,637 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango 0 - CS
+2026-02-19 20:45:25,638 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango 0 - CS
+2026-02-19 20:45:25,638 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango 0 - CS
+2026-02-19 20:45:25,638 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango 0 - CS
+2026-02-19 20:45:25,639 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango 0 - CS
+2026-02-19 20:45:25,639 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango 0 - CS
+2026-02-19 20:45:25,639 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango 0 - CS
+2026-02-19 20:45:25,639 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango 0 - CS
+2026-02-19 20:45:25,640 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango 0 - CS
+2026-02-19 20:45:25,640 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango 0 - CS
+2026-02-19 20:45:25,640 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango 0 - CS
+2026-02-19 20:45:25,640 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango 0 - CS
+2026-02-19 20:45:25,641 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango 0 - CS
+2026-02-19 20:45:25,641 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango 0 - CS
+2026-02-19 20:45:25,641 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango 0 - CS
+2026-02-19 20:45:25,642 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango 0 - CS
+2026-02-19 20:45:25,642 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango 0 - CS
+2026-02-19 20:45:25,642 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango 0 - CS
+2026-02-19 20:45:25,643 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango 0 - CS
+2026-02-19 20:45:25,643 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango 0 - CS
+2026-02-19 20:45:25,643 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango 0 - CS
+2026-02-19 20:45:25,643 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango 0 - CS
+2026-02-19 20:45:25,644 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango 0 - CS
+2026-02-19 20:45:25,644 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango 0 - CS
+2026-02-19 20:45:25,644 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango 0 - CS
+2026-02-19 20:45:25,645 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango 0 - CS
+2026-02-19 20:45:25,645 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango 0 - CS
+2026-02-19 20:45:25,645 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango 0 - CS
+2026-02-19 20:45:25,645 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango 0 - CS
+2026-02-19 20:45:25,646 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango 0 - CS
+2026-02-19 20:45:25,646 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango 0 - CS
+2026-02-19 20:45:25,646 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango 0 - CS
+2026-02-19 20:45:25,652 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango > CS
+2026-02-19 20:45:25,652 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango > CS
+2026-02-19 20:45:25,653 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango > CS
+2026-02-19 20:45:25,653 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango > CS
+2026-02-19 20:45:25,653 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango > CS
+2026-02-19 20:45:25,653 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango > CS
+2026-02-19 20:45:25,654 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango > CS
+2026-02-19 20:45:25,654 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango > CS
+2026-02-19 20:45:25,654 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango > CS
+2026-02-19 20:45:25,655 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango > CS
+2026-02-19 20:45:25,655 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango > CS
+2026-02-19 20:45:25,655 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango > CS
+2026-02-19 20:45:25,656 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango > CS
+2026-02-19 20:45:25,656 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango > CS
+2026-02-19 20:45:25,656 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango > CS
+2026-02-19 20:45:25,656 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango > CS
+2026-02-19 20:45:25,657 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango > CS
+2026-02-19 20:45:25,657 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango > CS
+2026-02-19 20:45:25,657 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango > CS
+2026-02-19 20:45:25,658 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango > CS
+2026-02-19 20:45:25,658 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango > CS
+2026-02-19 20:45:25,658 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango > CS
+2026-02-19 20:45:25,659 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango > CS
+2026-02-19 20:45:25,659 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango > CS
+2026-02-19 20:45:25,659 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango > CS
+2026-02-19 20:45:25,660 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango > CS
+2026-02-19 20:45:25,660 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango > CS
+2026-02-19 20:45:25,660 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango > CS
+2026-02-19 20:45:25,661 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango > CS
+2026-02-19 20:45:25,661 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango > CS
+2026-02-19 20:45:25,661 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango > CS
+2026-02-19 20:45:25,661 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango > CS
+2026-02-19 20:45:25,662 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango > CS
+2026-02-19 20:45:25,662 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango > CS
+2026-02-19 20:45:25,662 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango > CS
+2026-02-19 20:45:25,663 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango > CS
+2026-02-19 20:45:25,663 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango > CS
+2026-02-19 20:45:25,663 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango > CS
+2026-02-19 20:45:25,663 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango > CS
+2026-02-19 20:45:25,664 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango > CS
+2026-02-19 20:45:25,664 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango > CS
+2026-02-19 20:45:25,664 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango > CS
+2026-02-19 20:45:25,665 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango > CS
+2026-02-19 20:45:25,665 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango > CS
+2026-02-19 20:45:25,665 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango > CS
+2026-02-19 20:45:25,665 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango > CS
+2026-02-19 20:45:25,666 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango > CS
+2026-02-19 20:45:25,666 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango > CS
+2026-02-19 20:45:25,671 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 4 - Todo el consumo
+2026-02-19 20:45:25,672 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 4 - Todo el consumo
+2026-02-19 20:45:25,672 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 4 - Todo el consumo
+2026-02-19 20:45:25,672 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 4 - Todo el consumo
+2026-02-19 20:45:25,673 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 4 - Todo el consumo
+2026-02-19 20:45:25,673 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 4 - Todo el consumo
+2026-02-19 20:45:25,673 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 4 - Todo el consumo
+2026-02-19 20:45:25,674 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 4 - Todo el consumo
+2026-02-19 20:45:25,674 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 4 - Todo el consumo
+2026-02-19 20:45:25,674 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 4 - Todo el consumo
+2026-02-19 20:45:25,674 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 4 - Todo el consumo
+2026-02-19 20:45:25,675 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 4 - Todo el consumo
+2026-02-19 20:45:25,675 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 4 - Todo el consumo
+2026-02-19 20:45:25,675 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 4 - Todo el consumo
+2026-02-19 20:45:25,676 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 4 - Todo el consumo
+2026-02-19 20:45:25,676 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 4 - Todo el consumo
+2026-02-19 20:45:25,676 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 4 - Todo el consumo
+2026-02-19 20:45:25,677 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 4 - Todo el consumo
+2026-02-19 20:45:25,677 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 4 - Todo el consumo
+2026-02-19 20:45:25,677 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 4 - Todo el consumo
+2026-02-19 20:45:25,677 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 4 - Todo el consumo
+2026-02-19 20:45:25,678 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 4 - Todo el consumo
+2026-02-19 20:45:25,678 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 4 - Todo el consumo
+2026-02-19 20:45:25,678 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 4 - Todo el consumo
+2026-02-19 20:45:25,678 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 4 - Todo el consumo
+2026-02-19 20:45:25,679 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 4 - Todo el consumo
+2026-02-19 20:45:25,679 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 4 - Todo el consumo
+2026-02-19 20:45:25,679 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 4 - Todo el consumo
+2026-02-19 20:45:25,680 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 4 - Todo el consumo
+2026-02-19 20:45:25,680 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 4 - Todo el consumo
+2026-02-19 20:45:25,680 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 4 - Todo el consumo
+2026-02-19 20:45:25,681 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 4 - Todo el consumo
+2026-02-19 20:45:25,681 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 4 - Todo el consumo
+2026-02-19 20:45:25,681 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 4 - Todo el consumo
+2026-02-19 20:45:25,681 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 4 - Todo el consumo
+2026-02-19 20:45:25,682 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 4 - Todo el consumo
+2026-02-19 20:45:25,682 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 4 - Todo el consumo
+2026-02-19 20:45:25,682 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 4 - Todo el consumo
+2026-02-19 20:45:25,683 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 4 - Todo el consumo
+2026-02-19 20:45:25,683 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 4 - Todo el consumo
+2026-02-19 20:45:25,683 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 4 - Todo el consumo
+2026-02-19 20:45:25,684 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 4 - Todo el consumo
+2026-02-19 20:45:25,684 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 4 - Todo el consumo
+2026-02-19 20:45:25,684 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 4 - Todo el consumo
+2026-02-19 20:45:25,684 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 4 - Todo el consumo
+2026-02-19 20:45:25,685 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 4 - Todo el consumo
+2026-02-19 20:45:25,685 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 4 - Todo el consumo
+2026-02-19 20:45:25,685 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 4 - Todo el consumo
+2026-02-19 20:45:25,691 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,691 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,692 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,692 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,692 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,693 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,693 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,693 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,694 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,694 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,694 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,695 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,695 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,695 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,695 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,696 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,696 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,696 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,697 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,697 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,697 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,698 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,698 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,698 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,698 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,699 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,699 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,699 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,699 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,700 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,700 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,700 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,701 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,701 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,701 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,702 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,702 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,702 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,702 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,703 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,703 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,703 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,704 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,704 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,704 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,704 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,705 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,705 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,705 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,706 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,706 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,706 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,706 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,707 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,707 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,707 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,708 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,708 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,708 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,709 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,709 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,709 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,710 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,710 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,710 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,710 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,711 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,711 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,711 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,712 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,712 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,712 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,712 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,713 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,713 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,713 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,714 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,714 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,714 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,714 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,715 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,715 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,715 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,715 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,716 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,716 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,716 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,717 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,717 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,717 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,718 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,718 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,718 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,719 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,719 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,719 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 20:45:25,724 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 y 6 - Todo el consumo
+2026-02-19 20:45:25,724 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 y 6 - Todo el consumo
+2026-02-19 20:45:25,725 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 y 6 - Todo el consumo
+2026-02-19 20:45:25,725 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 y 6 - Todo el consumo
+2026-02-19 20:45:25,725 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 y 6 - Todo el consumo
+2026-02-19 20:45:25,726 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 y 6 - Todo el consumo
+2026-02-19 20:45:25,726 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 y 6 - Todo el consumo
+2026-02-19 20:45:25,726 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 y 6 - Todo el consumo
+2026-02-19 20:45:25,727 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 y 6 - Todo el consumo
+2026-02-19 20:45:25,727 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 y 6 - Todo el consumo
+2026-02-19 20:45:25,727 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 y 6 - Todo el consumo
+2026-02-19 20:45:25,727 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 y 6 - Todo el consumo
+2026-02-19 20:45:25,728 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 y 6 - Todo el consumo
+2026-02-19 20:45:25,728 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 y 6 - Todo el consumo
+2026-02-19 20:45:25,728 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 y 6 - Todo el consumo
+2026-02-19 20:45:25,728 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 y 6 - Todo el consumo
+2026-02-19 20:45:25,729 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 y 6 - Todo el consumo
+2026-02-19 20:45:25,729 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 y 6 - Todo el consumo
+2026-02-19 20:45:25,729 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 y 6 - Todo el consumo
+2026-02-19 20:45:25,730 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 y 6 - Todo el consumo
+2026-02-19 20:45:25,730 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 y 6 - Todo el consumo
+2026-02-19 20:45:25,730 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 y 6 - Todo el consumo
+2026-02-19 20:45:25,731 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 y 6 - Todo el consumo
+2026-02-19 20:45:25,731 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 y 6 - Todo el consumo
+2026-02-19 20:45:25,731 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 y 6 - Todo el consumo
+2026-02-19 20:45:25,732 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 y 6 - Todo el consumo
+2026-02-19 20:45:25,732 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 y 6 - Todo el consumo
+2026-02-19 20:45:25,732 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 y 6 - Todo el consumo
+2026-02-19 20:45:25,732 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 y 6 - Todo el consumo
+2026-02-19 20:45:25,733 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 y 6 - Todo el consumo
+2026-02-19 20:45:25,733 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 y 6 - Todo el consumo
+2026-02-19 20:45:25,733 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 y 6 - Todo el consumo
+2026-02-19 20:45:25,734 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 y 6 - Todo el consumo
+2026-02-19 20:45:25,734 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 y 6 - Todo el consumo
+2026-02-19 20:45:25,734 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 y 6 - Todo el consumo
+2026-02-19 20:45:25,735 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 y 6 - Todo el consumo
+2026-02-19 20:45:25,735 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 y 6 - Todo el consumo
+2026-02-19 20:45:25,735 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 y 6 - Todo el consumo
+2026-02-19 20:45:25,735 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 y 6 - Todo el consumo
+2026-02-19 20:45:25,736 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 y 6 - Todo el consumo
+2026-02-19 20:45:25,736 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 y 6 - Todo el consumo
+2026-02-19 20:45:25,736 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 y 6 - Todo el consumo
+2026-02-19 20:45:25,736 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 y 6 - Todo el consumo
+2026-02-19 20:45:25,737 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 y 6 - Todo el consumo
+2026-02-19 20:45:25,737 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 y 6 - Todo el consumo
+2026-02-19 20:45:25,737 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 y 6 - Todo el consumo
+2026-02-19 20:45:25,738 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 y 6 - Todo el consumo
+2026-02-19 20:45:25,738 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 y 6 - Todo el consumo
+2026-02-19 20:45:25,743 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,744 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,744 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,744 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,744 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,745 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,745 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,745 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,746 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,746 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,746 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,747 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,747 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,747 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,747 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,748 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,748 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,748 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,749 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,749 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,749 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,749 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,750 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,750 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,750 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,751 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,751 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,751 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,752 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,752 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,752 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,752 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,753 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,753 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,753 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,753 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,754 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,754 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,755 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,755 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,755 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,756 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,756 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,756 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,756 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,757 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,757 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,757 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,757 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,758 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,758 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,758 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,759 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,759 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,759 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,760 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,760 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,760 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,760 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,761 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,761 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,761 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,762 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,762 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,762 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,762 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,763 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,763 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,763 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,764 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,764 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,764 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,765 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,765 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,765 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,765 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,766 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,766 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,766 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,766 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,767 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,767 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,767 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,768 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,768 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,768 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,768 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,769 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,769 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,769 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,770 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,770 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,770 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,770 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,771 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,771 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 20:45:25,807 - INFO - ==== PROCESO FINALIZADO ====
+2026-02-19 21:07:29,098 - INFO - ==== INICIO ====
+2026-02-19 21:07:29,098 - INFO - Iniciando extract intento 1
+2026-02-19 21:07:29,107 - INFO - Extract OK - filas: 3623
+2026-02-19 21:07:29,108 - INFO - Iniciando transform intento 1
+2026-02-19 21:07:29,108 - INFO - Transform - inicio
+2026-02-19 21:07:29,111 - ERROR - transform falló intento 1: 'Rango de Conso'
+2026-02-19 21:07:31,112 - INFO - Iniciando transform intento 2
+2026-02-19 21:07:31,112 - INFO - Transform - inicio
+2026-02-19 21:07:31,115 - ERROR - transform falló intento 2: 'Rango de Conso'
+2026-02-19 21:07:33,115 - INFO - Iniciando transform intento 3
+2026-02-19 21:07:33,115 - INFO - Transform - inicio
+2026-02-19 21:07:33,118 - ERROR - transform falló intento 3: 'Rango de Conso'
+2026-02-19 21:07:35,119 - ERROR - ERROR GENERAL: transform falló completamente
+2026-02-19 21:07:35,974 - ERROR - Error enviando correo: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials a1e0cc1a2514c-94afd14e0d3sm15909107241.2 - gsmtp')
+2026-02-19 21:13:02,288 - INFO - ==== INICIO DEL PROCESO ====
+2026-02-19 21:13:02,289 - INFO - Extrayendo datos...
+2026-02-19 21:13:02,296 - INFO - Transformando datos...
+2026-02-19 21:13:02,328 - INFO - Cargando datos en base de datos...
+2026-02-19 21:13:02,391 - INFO - Iniciando modelado hasta 2025
+2026-02-19 21:13:02,412 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango 0 - CS
+2026-02-19 21:13:02,430 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango > CS
+2026-02-19 21:13:02,447 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango 0 - CS
+2026-02-19 21:13:02,464 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango > CS
+2026-02-19 21:13:02,481 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango 0 - CS
+2026-02-19 21:13:02,498 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango > CS
+2026-02-19 21:13:02,515 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 4 - Todo el consumo
+2026-02-19 21:13:02,543 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 21:13:02,560 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 y 6 - Todo el consumo
+2026-02-19 21:13:02,587 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 21:13:02,626 - INFO - ==== PROCESO FINALIZADO EXITOSAMENTE ====
+2026-02-19 21:17:17,034 - INFO - ==== INICIO DEL PROCESO ====
+2026-02-19 21:17:17,034 - INFO - Extrayendo datos...
+2026-02-19 21:17:17,041 - INFO - Transformando datos...
+2026-02-19 21:17:17,073 - INFO - Cargando datos en base de datos...
+2026-02-19 21:17:17,132 - INFO - Iniciando modelado hasta 2025
+2026-02-19 21:17:17,152 - INFO - Proyeccion generada: Residencial - Estrato 1 - Rango 0 - CS
+2026-02-19 21:17:17,171 - INFO - Proyeccion generada: Residencial - Estrato 1 - Rango > CS
+2026-02-19 21:17:17,188 - INFO - Proyeccion generada: Residencial - Estrato 2 - Rango 0 - CS
+2026-02-19 21:17:17,205 - INFO - Proyeccion generada: Residencial - Estrato 2 - Rango > CS
+2026-02-19 21:17:17,221 - INFO - Proyeccion generada: Residencial - Estrato 3 - Rango 0 - CS
+2026-02-19 21:17:17,237 - INFO - Proyeccion generada: Residencial - Estrato 3 - Rango > CS
+2026-02-19 21:17:17,253 - INFO - Proyeccion generada: Residencial - Estrato 4 - Todo el consumo
+2026-02-19 21:17:17,280 - INFO - Proyeccion generada: Residencial - Estrato 5 - Todo el consumo
+2026-02-19 21:17:17,296 - INFO - Proyeccion generada: Residencial - Estrato 5 y 6 - Todo el consumo
+2026-02-19 21:17:17,323 - INFO - Proyeccion generada: Residencial - Estrato 6 - Todo el consumo
+2026-02-19 21:17:17,360 - INFO - ==== PROCESO FINALIZADO EXITOSAMENTE ====
+2026-02-19 21:17:30,439 - INFO - ==== INICIO DEL PROCESO ====
+2026-02-19 21:17:30,439 - INFO - Extrayendo datos...
+2026-02-19 21:17:30,447 - INFO - Transformando datos...
+2026-02-19 21:17:30,480 - INFO - Cargando datos en base de datos...
+2026-02-19 21:17:30,532 - INFO - Iniciando modelado hasta 2025
+2026-02-19 21:17:30,552 - INFO - Proyeccion generada: Residencial - Estrato 1 - Rango 0 - CS
+2026-02-19 21:17:30,568 - INFO - Proyeccion generada: Residencial - Estrato 1 - Rango > CS
+2026-02-19 21:17:30,584 - INFO - Proyeccion generada: Residencial - Estrato 2 - Rango 0 - CS
+2026-02-19 21:17:30,600 - INFO - Proyeccion generada: Residencial - Estrato 2 - Rango > CS
+2026-02-19 21:17:30,617 - INFO - Proyeccion generada: Residencial - Estrato 3 - Rango 0 - CS
+2026-02-19 21:17:30,633 - INFO - Proyeccion generada: Residencial - Estrato 3 - Rango > CS
+2026-02-19 21:17:30,649 - INFO - Proyeccion generada: Residencial - Estrato 4 - Todo el consumo
+2026-02-19 21:17:30,676 - INFO - Proyeccion generada: Residencial - Estrato 5 - Todo el consumo
+2026-02-19 21:17:30,692 - INFO - Proyeccion generada: Residencial - Estrato 5 y 6 - Todo el consumo
+2026-02-19 21:17:30,719 - INFO - Proyeccion generada: Residencial - Estrato 6 - Todo el consumo
+2026-02-19 21:17:30,747 - INFO - ==== PROCESO FINALIZADO EXITOSAMENTE ====
+2026-02-19 21:17:50,903 - INFO - ==== INICIO DEL PROCESO ====
+2026-02-19 21:17:50,903 - INFO - Extrayendo datos...
+2026-02-19 21:17:50,911 - INFO - Transformando datos...
+2026-02-19 21:17:50,951 - INFO - Cargando datos en base de datos...
+2026-02-19 21:17:51,037 - INFO - Iniciando modelado hasta 2025
+2026-02-19 21:17:51,058 - INFO - Proyeccion generada: Residencial - Estrato 1 - Rango 0 - CS
+2026-02-19 21:17:51,074 - INFO - Proyeccion generada: Residencial - Estrato 1 - Rango > CS
+2026-02-19 21:17:51,095 - INFO - Proyeccion generada: Residencial - Estrato 2 - Rango 0 - CS
+2026-02-19 21:17:51,115 - INFO - Proyeccion generada: Residencial - Estrato 2 - Rango > CS
+2026-02-19 21:17:51,131 - INFO - Proyeccion generada: Residencial - Estrato 3 - Rango 0 - CS
+2026-02-19 21:17:51,146 - INFO - Proyeccion generada: Residencial - Estrato 3 - Rango > CS
+2026-02-19 21:17:51,161 - INFO - Proyeccion generada: Residencial - Estrato 4 - Todo el consumo
+2026-02-19 21:17:51,184 - INFO - Proyeccion generada: Residencial - Estrato 5 - Todo el consumo
+2026-02-19 21:17:51,197 - INFO - Proyeccion generada: Residencial - Estrato 5 y 6 - Todo el consumo
+2026-02-19 21:17:51,220 - INFO - Proyeccion generada: Residencial - Estrato 6 - Todo el consumo
+2026-02-19 21:17:51,253 - INFO - ==== PROCESO FINALIZADO EXITOSAMENTE ====
+2026-02-19 21:17:58,612 - INFO - ==== INICIO DEL PROCESO ====
+2026-02-19 21:17:58,613 - INFO - Extrayendo datos...
+2026-02-19 21:17:58,622 - INFO - Transformando datos...
+2026-02-19 21:17:58,665 - INFO - Cargando datos en base de datos...
+2026-02-19 21:17:58,727 - INFO - Iniciando modelado hasta 2025
+2026-02-19 21:17:58,747 - INFO - Proyeccion generada: Residencial - Estrato 1 - Rango 0 - CS
+2026-02-19 21:17:58,761 - INFO - Proyeccion generada: Residencial - Estrato 1 - Rango > CS
+2026-02-19 21:17:58,776 - INFO - Proyeccion generada: Residencial - Estrato 2 - Rango 0 - CS
+2026-02-19 21:17:58,791 - INFO - Proyeccion generada: Residencial - Estrato 2 - Rango > CS
+2026-02-19 21:17:58,804 - INFO - Proyeccion generada: Residencial - Estrato 3 - Rango 0 - CS
+2026-02-19 21:17:58,819 - INFO - Proyeccion generada: Residencial - Estrato 3 - Rango > CS
+2026-02-19 21:17:58,833 - INFO - Proyeccion generada: Residencial - Estrato 4 - Todo el consumo
+2026-02-19 21:17:58,858 - INFO - Proyeccion generada: Residencial - Estrato 5 - Todo el consumo
+2026-02-19 21:17:58,874 - INFO - Proyeccion generada: Residencial - Estrato 5 y 6 - Todo el consumo
+2026-02-19 21:17:58,904 - INFO - Proyeccion generada: Residencial - Estrato 6 - Todo el consumo
+2026-02-19 21:17:58,953 - INFO - ==== PROCESO FINALIZADO EXITOSAMENTE ====
+2026-02-19 21:19:16,494 - INFO - ==== INICIO DEL PROCESO ====
+2026-02-19 21:19:16,494 - INFO - Extrayendo datos...
+2026-02-19 21:19:16,502 - INFO - Transformando datos...
+2026-02-19 21:19:16,538 - INFO - Cargando datos en base de datos...
+2026-02-19 21:19:16,600 - INFO - Iniciando modelado hasta 2025
+2026-02-19 21:19:16,621 - INFO - Proyeccion generada: Residencial - Estrato 1 - Rango 0 - CS
+2026-02-19 21:19:16,638 - INFO - Proyeccion generada: Residencial - Estrato 1 - Rango > CS
+2026-02-19 21:19:16,654 - INFO - Proyeccion generada: Residencial - Estrato 2 - Rango 0 - CS
+2026-02-19 21:19:16,671 - INFO - Proyeccion generada: Residencial - Estrato 2 - Rango > CS
+2026-02-19 21:19:16,688 - INFO - Proyeccion generada: Residencial - Estrato 3 - Rango 0 - CS
+2026-02-19 21:19:16,705 - INFO - Proyeccion generada: Residencial - Estrato 3 - Rango > CS
+2026-02-19 21:19:16,722 - INFO - Proyeccion generada: Residencial - Estrato 4 - Todo el consumo
+2026-02-19 21:19:16,750 - INFO - Proyeccion generada: Residencial - Estrato 5 - Todo el consumo
+2026-02-19 21:19:16,766 - INFO - Proyeccion generada: Residencial - Estrato 5 y 6 - Todo el consumo
+2026-02-19 21:19:16,794 - INFO - Proyeccion generada: Residencial - Estrato 6 - Todo el consumo
+2026-02-19 21:19:16,835 - INFO - ==== PROCESO FINALIZADO EXITOSAMENTE ====
+2026-02-19 21:20:20,949 - INFO - ==== INICIO DEL PROCESO ====
+2026-02-19 21:20:20,949 - INFO - Extrayendo datos...
+2026-02-19 21:20:20,958 - INFO - Transformando datos...
+2026-02-19 21:20:20,999 - INFO - Cargando datos en base de datos...
+2026-02-19 21:20:21,063 - INFO - Iniciando modelado hasta 2025
+2026-02-19 21:20:21,086 - INFO - Proyeccion generada: Residencial - Estrato 1 - Rango 0 - CS
+2026-02-19 21:20:21,104 - INFO - Proyeccion generada: Residencial - Estrato 1 - Rango > CS
+2026-02-19 21:20:21,121 - INFO - Proyeccion generada: Residencial - Estrato 2 - Rango 0 - CS
+2026-02-19 21:20:21,137 - INFO - Proyeccion generada: Residencial - Estrato 2 - Rango > CS
+2026-02-19 21:20:21,154 - INFO - Proyeccion generada: Residencial - Estrato 3 - Rango 0 - CS
+2026-02-19 21:20:21,170 - INFO - Proyeccion generada: Residencial - Estrato 3 - Rango > CS
+2026-02-19 21:20:21,187 - INFO - Proyeccion generada: Residencial - Estrato 4 - Todo el consumo
+2026-02-19 21:20:21,214 - INFO - Proyeccion generada: Residencial - Estrato 5 - Todo el consumo
+2026-02-19 21:20:21,230 - INFO - Proyeccion generada: Residencial - Estrato 5 y 6 - Todo el consumo
+2026-02-19 21:20:21,258 - INFO - Proyeccion generada: Residencial - Estrato 6 - Todo el consumo
+2026-02-19 21:20:21,286 - INFO - ==== PROCESO FINALIZADO EXITOSAMENTE ====
+2026-02-19 21:20:22,184 - ERROR - Error enviando correo: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials 71dfb90a1353d-5674c25ecdesm16118248e0c.20 - gsmtp')
+2026-02-19 21:20:33,774 - INFO - ==== INICIO DEL PROCESO ====
+2026-02-19 21:20:33,774 - INFO - Extrayendo datos...
+2026-02-19 21:20:33,782 - INFO - Transformando datos...
+2026-02-19 21:20:33,819 - INFO - Cargando datos en base de datos...
+2026-02-19 21:20:33,874 - INFO - Iniciando modelado hasta 2025
+2026-02-19 21:20:33,895 - INFO - Proyeccion generada: Residencial - Estrato 1 - Rango 0 - CS
+2026-02-19 21:20:33,911 - INFO - Proyeccion generada: Residencial - Estrato 1 - Rango > CS
+2026-02-19 21:20:33,929 - INFO - Proyeccion generada: Residencial - Estrato 2 - Rango 0 - CS
+2026-02-19 21:20:33,946 - INFO - Proyeccion generada: Residencial - Estrato 2 - Rango > CS
+2026-02-19 21:20:33,965 - INFO - Proyeccion generada: Residencial - Estrato 3 - Rango 0 - CS
+2026-02-19 21:20:33,985 - INFO - Proyeccion generada: Residencial - Estrato 3 - Rango > CS
+2026-02-19 21:20:34,003 - INFO - Proyeccion generada: Residencial - Estrato 4 - Todo el consumo
+2026-02-19 21:20:34,034 - INFO - Proyeccion generada: Residencial - Estrato 5 - Todo el consumo
+2026-02-19 21:20:34,051 - INFO - Proyeccion generada: Residencial - Estrato 5 y 6 - Todo el consumo
+2026-02-19 21:20:34,078 - INFO - Proyeccion generada: Residencial - Estrato 6 - Todo el consumo
+2026-02-19 21:20:34,114 - INFO - ==== PROCESO FINALIZADO EXITOSAMENTE ====
+2026-02-19 21:20:34,889 - ERROR - Error enviando correo: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials a1e0cc1a2514c-94afd37d557sm15797202241.12 - gsmtp')
+2026-02-19 21:21:50,797 - INFO - ==== INICIO DEL PROCESO ====
+2026-02-19 21:21:50,797 - INFO - Extrayendo datos...
+2026-02-19 21:21:50,805 - INFO - Transformando datos...
+2026-02-19 21:21:50,847 - INFO - Cargando datos en base de datos...
+2026-02-19 21:21:50,908 - INFO - Iniciando modelado hasta 2025
+2026-02-19 21:21:50,929 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango 0 - CS
+2026-02-19 21:21:50,946 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango > CS
+2026-02-19 21:21:50,962 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango 0 - CS
+2026-02-19 21:21:50,979 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango > CS
+2026-02-19 21:21:50,997 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango 0 - CS
+2026-02-19 21:21:51,017 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango > CS
+2026-02-19 21:21:51,036 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 4 - Todo el consumo
+2026-02-19 21:21:51,065 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 21:21:51,080 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 y 6 - Todo el consumo
+2026-02-19 21:21:51,107 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 21:21:51,143 - INFO - ==== PROCESO FINALIZADO EXITOSAMENTE ====
+2026-02-19 21:27:49,019 - INFO - ==== INICIO DEL PROCESO ====
+2026-02-19 21:27:49,019 - INFO - Extrayendo datos...
+2026-02-19 21:27:49,026 - INFO - Transformando datos...
+2026-02-19 21:27:49,059 - INFO - Cargando datos en base de datos...
+2026-02-19 21:27:49,120 - INFO - Iniciando modelado hasta 2025
+2026-02-19 21:27:49,141 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango 0 - CS
+2026-02-19 21:27:49,158 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango > CS
+2026-02-19 21:27:49,174 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango 0 - CS
+2026-02-19 21:27:49,191 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango > CS
+2026-02-19 21:27:49,209 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango 0 - CS
+2026-02-19 21:27:49,228 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango > CS
+2026-02-19 21:27:49,246 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 4 - Todo el consumo
+2026-02-19 21:27:49,273 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 21:27:49,290 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 y 6 - Todo el consumo
+2026-02-19 21:27:49,318 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 21:27:49,359 - INFO - ==== PROCESO FINALIZADO EXITOSAMENTE ====
+2026-02-19 21:40:56,680 - INFO - ==== INICIO DEL PROCESO ====
+2026-02-19 21:40:56,680 - INFO - Extrayendo datos...
+2026-02-19 21:40:56,688 - INFO - Transformando datos...
+2026-02-19 21:40:56,721 - INFO - Cargando datos en base de datos...
+2026-02-19 21:40:56,783 - INFO - Iniciando modelado hasta 2025
+2026-02-19 21:40:56,803 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango 0 - CS
+2026-02-19 21:40:56,820 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 1 - Rango > CS
+2026-02-19 21:40:56,837 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango 0 - CS
+2026-02-19 21:40:56,854 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 2 - Rango > CS
+2026-02-19 21:40:56,872 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango 0 - CS
+2026-02-19 21:40:56,891 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 3 - Rango > CS
+2026-02-19 21:40:56,910 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 4 - Todo el consumo
+2026-02-19 21:40:56,941 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 - Todo el consumo
+2026-02-19 21:40:56,960 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 5 y 6 - Todo el consumo
+2026-02-19 21:40:56,991 - INFO - Proyeccion generada hasta 2025 para Residencial - Estrato 6 - Todo el consumo
+2026-02-19 21:40:57,030 - INFO - ==== PROCESO FINALIZADO EXITOSAMENTE ====
